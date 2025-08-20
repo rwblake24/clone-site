@@ -93,7 +93,7 @@ nav {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  margin: 10px;
+  margin: 10px 0;
 }
 
 .image-box-2 img {
